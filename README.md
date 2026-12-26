@@ -23,6 +23,5 @@ Install Ollama from https://ollama.com, pull a small model, then set
     python -m unittest discover tests
 
 ## Next steps
-- Put the app online
 - Read scanned PDFs
 - Measure how often the right chunk is found

@@ -1,0 +1,3 @@
+A stack is a data structure that follows Last In First Out. Items are added with push and removed with pop.
+A queue follows First In First Out. Items are added at the rear and removed from the front.
+Binary search finds an item in a sorted list by halving the search range each step. It takes O(log n) time.

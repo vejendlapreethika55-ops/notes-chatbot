@@ -1,5 +1,7 @@
 # Notes Chatbot (RAG)
 
+Live demo: https://preetika-notes-chatbot.streamlit.app
+
 Ask questions about your own study notes. It splits notes into chunks, turns them
 into embeddings and finds the most relevant ones. With Ollama, a local model
 writes an answer from those chunks.
